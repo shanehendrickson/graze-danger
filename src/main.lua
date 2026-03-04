@@ -1,0 +1,12 @@
+function _init()
+    state.register("game", game)
+    state.switch("game") -- for now, switch immediately to 'game'
+end
+
+function _update()
+    state.update()
+end
+
+function _draw()
+    state.draw()
+end
