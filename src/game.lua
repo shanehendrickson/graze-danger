@@ -1,15 +1,20 @@
 -- game state
-game = {}
+game = {
+    entities = {}
+}
+
 
 function game:init()
     -- runs once when state switches to "game"
+    add(self.entities, player)
 end
 
 function game:update()
     -- runs every frame
+    for e in all(self.entities) do e:update() end
 end
 
 function game:draw()
     cls()
-    print("shooter project initialized", 10, 10, 7)
+    for e in all(self.entities) do e:draw() end
 end

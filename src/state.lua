@@ -18,12 +18,12 @@ end
 
 function state.update()
     if state.current and state.current.update then
-        state.current.update()
+        state.current:update()
     end
 end
 
 function state.draw()
     if state.current and state.current.draw then
-        state.current.draw()
+        state.current:draw()
     end
 end
